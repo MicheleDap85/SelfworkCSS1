@@ -1,0 +1,27 @@
+h5 {
+    color: red;
+}
+
+h3 {
+    color: yellow;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+p {
+    color: green;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.bgColor {
+    background-color: lightgray;
+}
+
+.bgColor:hover {
+    background-color: gray;
+}
+
+.bgImage {
+    background-image: url('https://picsum.photos/seed/picsum/200/300');
+    background-size: cover;
+    background-position: center;
+}
